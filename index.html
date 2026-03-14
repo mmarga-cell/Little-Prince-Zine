@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>The Little Prince</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Shared stars background -->
+  <div id="stars"></div>
+
+  <!-- Hover image (shared) -->
+  <img id="hover-img" alt="">
+
+  <!-- ============ COVER ============ -->
+  <div id="cover">
+    <div class="credit">By MangoMarga</div>
+
+    <div class="text">
+      <div class="line">An adventure with a</div>
+
+      <div class="line">
+        <span class="hover-word" data-img="img/71OZY035QKL._AC_UF1000,1000_QL80_.jpg">LITTLE PRINCE</span>
+        &nbsp;in&nbsp;
+        <span class="author" data-img="img/MV5BNzQ0YWMxNzYtOWM1Ni00MDM0LWI4ZDMtOTZjNzc2OThmMGY1XkEyXkFqcGc@._V1_.jpg">Antoine de Saint-Exupéry</span>
+      </div>
+
+      <div class="line">wide ever expansive</div>
+
+      <div class="line">
+        milky way, with a
+        <span class="user-wrap">
+          <span class="user-text">USER</span>
+          <span class="pilot" data-img="img/istockphoto-118564929-612x612.jpg">PILOT</span>
+        </span>
+      </div>
+    </div>
+
+    <button class="start-btn" id="startReading">Start Reading</button>
+  </div>
+
+  <!-- ============ READER ============ -->
+  <div id="reader">
+    <div id="words"></div>
+    <button id="listenBtn">Start Listening</button>
+  </div>
+
+  <!-- Wave canvas -->
+  <canvas id="waveCanvas"></canvas>
+
+  <script src="https://unpkg.com/paper"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
